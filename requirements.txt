@@ -1,0 +1,2 @@
+# Projeto usa apenas biblioteca padrão do Python
+# Se quiser gerar PNG a partir do DOT, instale o Graphviz no sistema (não é via pip).

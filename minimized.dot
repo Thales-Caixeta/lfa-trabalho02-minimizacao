@@ -1,0 +1,18 @@
+digraph "DFA Minimizado" {
+  rankdir=LR;
+  node [shape=circle];
+  "A0" [shape=circle];
+  "A1" [shape=circle];
+  "A2" [shape=doublecircle];
+  "A3" [shape=circle];
+  "__start__" [shape=point, label=""];
+  "__start__" -> "A0";
+  "A0" -> "A1" [label="0"];
+  "A0" -> "A0" [label="1"];
+  "A1" -> "A2" [label="0"];
+  "A1" -> "A0" [label="1"];
+  "A2" -> "A2" [label="0"];
+  "A2" -> "A3" [label="1"];
+  "A3" -> "A2" [label="0"];
+  "A3" -> "A3" [label="1"];
+}
